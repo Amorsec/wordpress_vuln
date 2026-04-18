@@ -44,8 +44,8 @@ if ( isset( $paypalOrder->id ) ) {
 
 References:
 
-- [api.php](/home/xinchu/research/expr_llm4vd/LLM-VD-Trace/target_apps/wp_plugins/storeengine/addons/paypal/api.php#L56)
-- [api.php](/home/xinchu/research/expr_llm4vd/LLM-VD-Trace/target_apps/wp_plugins/storeengine/addons/paypal/api.php#L106)
+- api.php: storeengine/addons/paypal/api.php#L56
+- api.php: storeengine/addons/paypal/api.php#L106
 
 ## Preconditions
 
